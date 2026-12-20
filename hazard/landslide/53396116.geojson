@@ -1,0 +1,1 @@
+{"type":"FeatureCollection","features":[{"type":"Feature","properties":{"designated":true,"phenomenon":"steep_slope","zone":"warning"},"geometry":{"type":"Polygon","coordinates":[[[139.21246,35.841927],[139.2125,35.84194],[139.2125,35.841858],[139.21246,35.841927]]]}}]}

@@ -1,6 +1,48 @@
 {
-  "version": "2026-12-20T07:39:57Z",
+  "version": "2026-12-20T07:40:35Z",
   "files": [
+    {
+      "path": "hazard/flood/index.json",
+      "hash": "sha256:b5169d85d01a01e16326db0f4bb0aa9310065102823c6d43470b4eb4dd910f2d",
+      "bytes": 166390,
+      "count": 1825,
+      "updated_at": "2026-12-20T07:40:35Z",
+      "source_date": "2025",
+      "source": {
+        "name": "国土数値情報（洪水浸水想定区域データ）",
+        "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A31a-2025.html",
+        "license": "CC BY 4.0",
+        "processed": true
+      }
+    },
+    {
+      "path": "hazard/landslide/index.json",
+      "hash": "sha256:1907f6dbc7ec296f3c4c6a136554d7ed6756c65a259f047ee4f0e6ee9cc7546f",
+      "bytes": 103512,
+      "count": 1134,
+      "updated_at": "2026-12-20T07:40:35Z",
+      "source_date": "2025",
+      "source": {
+        "name": "国土数値情報（土砂災害警戒区域データ）",
+        "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A33-2025.html",
+        "license": "CC BY 4.0",
+        "processed": true
+      }
+    },
+    {
+      "path": "hazard/tsunami/index.json",
+      "hash": "sha256:9f7e9969b02280a2f4b942b350cdd6be87eb9f78018cc82deab468e05d37d986",
+      "bytes": 34890,
+      "count": 380,
+      "updated_at": "2026-12-20T07:40:35Z",
+      "source_date": "2023",
+      "source": {
+        "name": "国土数値情報（津波浸水想定データ）",
+        "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A40-2023.html",
+        "license": "CC BY 4.0",
+        "processed": true
+      }
+    },
     {
       "path": "shelter/13.geojson",
       "hash": "sha256:4e15e6b1304fd1a6110a88b8ef21311d9c3685878cc6e880625edaf7b2af6d72",

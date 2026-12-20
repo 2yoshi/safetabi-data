@@ -1,0 +1,1 @@
+{"type":"FeatureCollection","features":[{"type":"Feature","properties":{"designated":true,"phenomenon":"debris_flow","zone":"warning"},"geometry":{"type":"Polygon","coordinates":[[[139.813998,33.058333],[139.814175,33.058333],[139.814126,33.058266],[139.814074,33.058275],[139.814054,33.05831],[139.813998,33.058333]]]}}]}
