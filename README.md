@@ -13,6 +13,7 @@ SafeTabi が使う防災データ（GeoJSON）です。GitHub Actions が自動�
 | `hazard/flood/` | [国土数値情報（洪水浸水想定区域データ）](https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A31a-2025.html)（国土交通省） | CC BY 4.0 |
 | `hazard/landslide/` | [国土数値情報（土砂災害警戒区域データ）](https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A33-2025.html)（国土交通省） | CC BY 4.0 |
 | `hazard/tsunami/` | [国土数値情報（津波浸水想定データ）](https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A40-2023.html)（国土交通省） | CC BY 4.0 |
+| `area/` | [国土数値情報（行政区域データ）](https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html)（国土交通省）、[市区町村別メッシュ・コード一覧](https://www.stat.go.jp/data/mesh/m_itiran.html)（総務省統計局） | CC BY 4.0、公共データ利用規約（PDL1.0） |
 
 各データの基準日は `manifest.json` の `source_date` にあります。
 
