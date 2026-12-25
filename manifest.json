@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-21T04:32:23Z",
+  "version": "2026-12-25T21:19:56Z",
   "files": [
     {
       "path": "area/index.json",
@@ -59,10 +59,10 @@
     },
     {
       "path": "shelter/13.geojson",
-      "hash": "sha256:d94322355a83ccda9b03ecd2514c7040a2b35d21544c5f3a7007ba241c406a9a",
-      "bytes": 889089,
-      "count": 2272,
-      "updated_at": "2026-12-20T12:14:17Z",
+      "hash": "sha256:4332d23bdb47c804323cae6a3652bec2709efa25619122e83f98267a760de072",
+      "bytes": 888741,
+      "count": 2271,
+      "updated_at": "2026-12-25T21:19:56Z",
       "source_date": "2026-12-08",
       "source": {
         "name": "国土地理院 指定緊急避難場所データ",
